@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.mwu</groupId>
+        <artifactId>one-framework</artifactId>
+        <version>2025.11-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>one-spring-boot-starter-web</artifactId>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+    <dependencies>
+
+
+<!--        <dependency>-->
+<!--            <groupId>com.mwu</groupId>-->
+<!--            <artifactId>one-common</artifactId>-->
+<!--            <version>2025.11-SNAPSHOT</version>-->
+<!--        </dependency>-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+    <!--  <optional>true</optional> 在 Maven 依赖里表示“可选依赖”，其作用是阻断传递性：-->
+    <!--      当前模块仍可编译并使用该依赖，但依赖当前模块的下游工程不会自动继承这个依赖，必须在下游工程显式声明才会被拉入-->
+        <dependency>
+            <!-- 用于生成自定义的 Spring @ConfigurationProperties 配置类的说明文件 -->
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.aspectj</groupId>
+            <artifactId>aspectjweaver</artifactId>
+            <scope>provided</scope> <!-- 解决工具类 SpringExpressionUtils 加载的时候访问不到 org.aspectj.lang.JoinPoint 问题 -->
+        </dependency>
+
+
+
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+        </dependency>
+
+
+        <!--这段依赖用 provided 声明(在编译时可见（能引用类型、编译通过），但是不会打包到生成的产物里（jar/war 不包含该依赖）。)
+        -，意思是：在编译时可见（用于引用类型），但不会被打包到产物中，运行时需要容器或上游工程提供该类库。
+       - 项目里这样做的常见原因：作为一个 starter/公共模块不强制把 Spring Security 带到最终应用中，只是为了让 GlobalExceptionHandler
+       - 等编译时能引用 spring-security-core 的类型而已。-->
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-core</artifactId>
+            <scope>provided</scope> <!-- 设置为 provided，主要是 GlobalExceptionHandler 使用 -->
+        </dependency>
+        <dependency>
+            <groupId>com.google.guava</groupId>
+            <artifactId>guava</artifactId>
+            <scope>provided</scope> <!-- 设置为 provided，只有工具类需要使用到 -->
+        </dependency>
+
+<!--        soup 用于解析和处理 HTML。提供 DOM 解析、选择器（类似 jQuery）、清洗/消毒 HTML、从 HTML 提取文本等能力。-->
+<!--        项目里常见用途：从富文本/接口返回的 HTML 提取安全文本、生成/解析 HTML 片段、清理用户输入的富文本、处理第三方页面抓取或 API 文档中 HTML 内容。-->
+        <dependency>
+            <groupId>org.jsoup</groupId>
+            <artifactId>jsoup</artifactId>
+        </dependency>
+
+        <!-- Test 测试相关 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-inline</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+
+
+        <dependency>
+            <groupId>com.github.xiaoymin</groupId>
+            <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>

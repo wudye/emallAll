@@ -9,7 +9,12 @@
         <version>2025.11-SNAPSHOT</version>
     </parent>
 
-    <artifactId>one-framwork</artifactId>
+    <packaging>pom</packaging>
+    <modules>
+        <module>one-spring-boot-starter-web</module>
+        <module>one-common</module>
+    </modules>
+    <artifactId>one-framework</artifactId>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>

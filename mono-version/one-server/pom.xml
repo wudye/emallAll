@@ -17,9 +17,11 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
     <dependencies>
+
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <groupId>com.mwu</groupId>
+            <artifactId>one-module-system</artifactId>
+            <version>2025.11-SNAPSHOT</version>
         </dependency>
     </dependencies>
 

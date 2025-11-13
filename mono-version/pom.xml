@@ -13,8 +13,8 @@
         <module>one-dependencies</module>
         <module>one-server</module>
         <module>one-module-system</module>
-        <module>one-framwork</module>
         <module>one-module-infra</module>
+        <module>one-framework</module>
     </modules>
 
 

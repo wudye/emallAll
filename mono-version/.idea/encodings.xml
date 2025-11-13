@@ -1,12 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+    <file url="file://C:/Windows/System32/src/main/java" charset="UTF-8" />
+    <file url="file://C:/Windows/System32/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/allone-dependencies/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/allone-dependencies/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-dependencies/one-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-dependencies/one-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-dependencies/one-spring-boot-starter-web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-dependencies/one-spring-boot-starter-web/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-dependencies/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-dependencies/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/one-framwork/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/one-framwork/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-web/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-module-infra/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-module-infra/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-module-system/src/main/java" charset="UTF-8" />
