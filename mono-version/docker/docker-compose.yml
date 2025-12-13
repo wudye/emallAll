@@ -1,10 +1,12 @@
+
+
 services:
   mysql:
     image: mysql:latest
     container_name: one_all_mysql
     restart: unless-stopped
     environment:
-      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:123456789}
+      MYSQL_ROOT_PASSWORD: 123456789
       MYSQL_DATABASE: one_all_db
     ports:
       - "3306:3306"

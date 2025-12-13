@@ -1,0 +1,3 @@
+com.mwu.one.framework.security.config.OneSecurityAutoConfiguration
+com.mwu.one.framework.security.config.OneWebSecurityConfigurerAdapter
+com.mwu.one.framework.operatelog.config.OneOperateLogConfiguration

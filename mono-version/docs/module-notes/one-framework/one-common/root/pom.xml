@@ -174,21 +174,12 @@
             <scope>test</scope>
         </dependency>
 
-        <!--  Apache Commons + Guava 替代通用工具集 -->
-<!--        <dependency>-->
-<!--            <groupId>cn.hutool</groupId>-->
-<!--            <artifactId>hutool-all</artifactId>-->
-<!--        </dependency>-->
 
 <!--        <dependency>-->
 <!--            <groupId>com.alibaba</groupId>-->
 <!--            <artifactId>transmittable-thread-local</artifactId>-->
 <!--        </dependency>-->
 
-<!--        <dependency>-->
-<!--            <groupId>com.fhs-opensource</groupId> &lt;!&ndash; VO 数据翻译 &ndash;&gt;-->
-<!--            <artifactId>easy-trans-anno</artifactId> &lt;!&ndash; 默认引入的原因，方便 xxx-module-api 包使用 &ndash;&gt;-->
-<!--        </dependency>-->
 
 
     </dependencies>

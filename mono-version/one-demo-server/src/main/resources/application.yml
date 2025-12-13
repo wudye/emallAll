@@ -1,0 +1,15 @@
+
+
+server:
+  port: 8080
+
+
+
+spring:
+  application:
+    name: one-server
+
+
+one:
+  info:
+    base-package: com.mwu.one

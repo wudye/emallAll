@@ -21,12 +21,24 @@
     <knife4j.version>4.5.0</knife4j.version>
     <lombok.version>1.18.38</lombok.version>
     <maven.compiler.target>21</maven.compiler.target>
+    <jjwt.verson>0.12.7</jjwt.verson>
     <skywalking.version>9.5.0</skywalking.version>
     <mockito-inline.version>5.2.0</mockito-inline.version>
     <easy-trans.version>3.0.6</easy-trans.version>
+    <transmittable-thread-local.version>2.14.5</transmittable-thread-local.version>
   </properties>
   <dependencyManagement>
     <dependencies>
+      <dependency>
+        <groupId>com.alibaba</groupId>
+        <artifactId>transmittable-thread-local</artifactId>
+        <version>${transmittable-thread-local.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>cn.hutool</groupId>
+        <artifactId>hutool-all</artifactId>
+        <version>5.8.42</version>
+      </dependency>
       <dependency>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-dependencies</artifactId>
@@ -126,24 +138,19 @@
         <version>${commons-collections4.version}</version>
       </dependency>
       <dependency>
-        <groupId>com.fhs-opensource</groupId>
-        <artifactId>easy-trans-spring-boot-starter</artifactId>
-        <version>${easy-trans.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-context</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-commons</artifactId>
-          </exclusion>
-        </exclusions>
+        <groupId>io.jsonwebtoken</groupId>
+        <artifactId>jjwt-api</artifactId>
+        <version>${jjwt.verson}</version>
       </dependency>
       <dependency>
-        <groupId>com.fhs-opensource</groupId>
-        <artifactId>easy-trans-anno</artifactId>
-        <version>${easy-trans.version}</version>
+        <groupId>io.jsonwebtoken</groupId>
+        <artifactId>jjwt-impl</artifactId>
+        <version>${jjwt.verson}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.jsonwebtoken</groupId>
+        <artifactId>jjwt-jackson</artifactId>
+        <version>${jjwt.verson}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>

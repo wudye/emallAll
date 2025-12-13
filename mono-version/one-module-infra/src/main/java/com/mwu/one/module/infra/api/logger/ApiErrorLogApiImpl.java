@@ -1,0 +1,28 @@
+package com.mwu.one.module.infra.api.logger;
+
+
+import com.mwu.one.framework.hutoolcommon.biz.infra.logger.ApiErrorLogCommonApi;
+import com.mwu.one.framework.hutoolcommon.biz.infra.logger.dto.ApiErrorLogCreateReqDTO;
+import com.mwu.one.module.infra.service.logger.ApiErrorLogService;
+import jakarta.annotation.Resource;
+import org.springframework.stereotype.Service;
+import org.springframework.validation.annotation.Validated;
+
+/**
+ * API 访问日志的 API 接口
+ *
+ * @author 芋道源码
+ */
+@Service
+@Validated
+public class ApiErrorLogApiImpl implements ApiErrorLogCommonApi {
+
+    @Resource
+    private ApiErrorLogService apiErrorLogService;
+
+    @Override
+    public void createApiErrorLog(ApiErrorLogCreateReqDTO createDTO) {
+        apiErrorLogService.createApiErrorLog(createDTO);
+    }
+
+}

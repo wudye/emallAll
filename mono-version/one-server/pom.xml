@@ -15,6 +15,8 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <spring.boot.version>3.5.5</spring.boot.version>
+
     </properties>
     <dependencies>
 
@@ -23,6 +25,46 @@
             <artifactId>one-module-system</artifactId>
             <version>2025.11-SNAPSHOT</version>
         </dependency>
+        <dependency>
+            <groupId>com.mwu</groupId>
+            <artifactId>one-module-infra</artifactId>
+            <version>2025.11-SNAPSHOT</version>
+        </dependency>
+
+        <!-- spring boot 配置所需依赖 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- 服务保障相关 -->
+        <dependency>
+            <groupId>com.mwu</groupId>
+            <artifactId>one-spring-boot-starter-protection</artifactId>
+            <version>2025.11-SNAPSHOT</version>
+        </dependency>
+
+
     </dependencies>
+    <build>
+        <!-- 设置构建的 jar 包名 -->
+        <finalName>${project.artifactId}</finalName>
+        <plugins>
+            <!-- 打包 -->
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>${spring.boot.version}</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal> <!-- 将引入的 jar 打入其中 -->
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
 
 </project>

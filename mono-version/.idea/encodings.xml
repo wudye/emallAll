@@ -5,6 +5,26 @@
     <file url="file://C:/Windows/System32/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/allone-dependencies/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/allone-dependencies/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/1demo_web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/1demo_web/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/2mockFroWebClient/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/2mockFroWebClient/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/3autoConfigdemop/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/3autoConfigdemop/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/demo12/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/demo12/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/filterVsInterceptor/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/filterVsInterceptor/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/webdemooriginconfig/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/demo/webdemooriginconfig/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-module-infra/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-module-infra/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-module-system/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-module-system/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-demo-server/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-dependencies/one-common/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-dependencies/one-common/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-dependencies/one-spring-boot-starter-web/src/main/java" charset="UTF-8" />
@@ -13,6 +33,18 @@
     <file url="file://$PROJECT_DIR$/one-dependencies/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-framework/one-common/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-framework/one-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-hutoll-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-hutoll-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-modal/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-modal/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-biz-data-permission/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-biz-data-permission/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-protection/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-protection/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-security/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-security/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-spring-security-oauth2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-spring-security-oauth2/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-web/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-framework/one-spring-boot-starter-web/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/one-framework/src/main/java" charset="UTF-8" />

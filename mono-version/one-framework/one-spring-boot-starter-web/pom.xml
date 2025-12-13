@@ -19,11 +19,12 @@
     <dependencies>
 
 
-<!--        <dependency>-->
-<!--            <groupId>com.mwu</groupId>-->
-<!--            <artifactId>one-common</artifactId>-->
-<!--            <version>2025.11-SNAPSHOT</version>-->
-<!--        </dependency>-->
+        <dependency>
+            <groupId>com.mwu</groupId>
+            <artifactId>one-hutoll-common</artifactId>
+            <version>2025.11-SNAPSHOT</version>
+        </dependency>
+
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
@@ -63,7 +64,6 @@
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <scope>provided</scope> <!-- 设置为 provided，只有工具类需要使用到 -->
         </dependency>
 
 <!--        soup 用于解析和处理 HTML。提供 DOM 解析、选择器（类似 jQuery）、清洗/消毒 HTML、从 HTML 提取文本等能力。-->

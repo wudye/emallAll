@@ -1,0 +1,9 @@
+external:
+  api:
+    base-url: http://localhost:8081
+  backend:
+    base-url: http://localhost:8081/baApi
+
+spring:
+  main:
+    web-application-type: reactive

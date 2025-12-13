@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="520fc60d-2cf5-4fc3-9124-c47d2344c575" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../demo/1demo_web/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../demo/2mockFroWebClient/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../demo/3autoConfigdemop/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../demo/filterVsInterceptor/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../demo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../one-spring-boot-starter-protection/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../one-spring-boot-starter-security/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../docker/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../../docker/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../docs/module-notes/one-framework/one-common/root/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../docs/module-notes/one-framework/one-common/root/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-dependencies/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-dependencies/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-dependencies/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-common/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../one-common/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../one-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-spring-boot-starter-web/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../one-spring-boot-starter-web/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../one-spring-boot-starter-web/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../one-spring-boot-starter-web/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-module-infra/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-module-infra/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-module-infra/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-module-infra/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-module-system/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-module-system/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-module-system/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-module-system/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-server/.flattened-pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-server/.flattened-pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-server/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-server/src/main/java/com/mwu/one/server/controller/AppTempController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../one-server/src/main/java/com/mwu/one/server/controller/ServerApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../one-server/src/main/java/com/mwu/one/server/controller/ServerApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "wudye"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:wudye/emallAll.git",
+    "accountId": "20f9cd33-45a3-439c-babf-d1143e892b95"
+  }
+}]]></component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\apache-maven-3.9.11" />
+        <option name="localRepository" value="D:\mavenrepo" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\apache-maven-3.9.11\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="36ZCcTqx5JwYrsq82iPq72s7Yay" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "git-widget-placeholder": "seri03",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.27812.49" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.27812.49" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="520fc60d-2cf5-4fc3-9124-c47d2344c575" name="Changes" comment="" />
+      <created>1765204785611</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765204785611</updated>
+      <workItem from="1765204786629" duration="5000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

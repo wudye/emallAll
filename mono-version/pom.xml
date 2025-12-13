@@ -12,9 +12,10 @@
     <modules>
         <module>one-dependencies</module>
         <module>one-server</module>
-        <module>one-module-system</module>
-        <module>one-module-infra</module>
-        <module>one-framework</module>
+        <module>demo</module>
+        <module>one-demo-server</module>
+        <module>one-demo-module-system</module>
+        <module>one-demo-module-infra</module>
     </modules>
 
 
@@ -103,8 +104,23 @@
                     <artifactId>flatten-maven-plugin</artifactId>
                 </plugin>
             </plugins>
+            <!--只声明配置，不执行
+作为模板供子模块继承
+子模块需要显式引用插件才会生效 -->
         </pluginManagement>
+<!-- 实际效果对比
+位置
+父模块执行
+子模块执行
+<pluginManagement>
+❌ 不执行
+需显式声明
+<plugins>
+✅ 执行
+自动继承执行 -->
 
+        <!-- 声明并立即执行
+当前模块直接使用该插件 -->
 
         <plugins>
             <plugin>

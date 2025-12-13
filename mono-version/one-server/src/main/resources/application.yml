@@ -1,0 +1,75 @@
+spring:
+  application:
+    name: one-service
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: your-google-client-id.apps.googleusercontent.com
+            client-secret: your-google-client-secret
+            redirect-uri: http://localhost:8090/login/oauth2/code/google
+            scope:
+              - email
+              - profile
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/one_all_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC
+    username: root
+    password: 123456789
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 30000
+      max-lifetime: 600000
+      connection-timeout: 30000
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+
+server:
+  port: 8090
+
+
+logging:
+  file:
+    path: ./logs
+  level:
+    root: info
+    com.mwu.backend.controller: debug
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha
+
+jwt:
+  secret: IfNB0ZsvWCv0N1lPaex3FjVCdsdf/4GxSx12O93cXN0=
+  expiration: 3600000
+
+
+one:
+  info:
+    version: 1.0.0
+    base-package: cn.mwu.one
+  web:
+    admin-ui:
+      url: http://localhost:8090

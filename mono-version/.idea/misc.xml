@@ -5,11 +5,21 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/one-framework/pom.xml" />
+        <option value="$PROJECT_DIR$/one-framework/one-hutoll-common/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
       <set>
         <option value="$PROJECT_DIR$/allone-dependencies/pom.xml" />
+        <option value="$PROJECT_DIR$/demo/demo12/pom.xml" />
+        <option value="$PROJECT_DIR$/demo/webdemooriginconfig/pom.xml" />
+        <option value="$PROJECT_DIR$/one-framework/one-common/pom.xml" />
+        <option value="$PROJECT_DIR$/one-framework/one-modal/pom.xml" />
+        <option value="$PROJECT_DIR$/one-framework/one-spring-boot-starter-spring-security-oauth2/pom.xml" />
+        <option value="$PROJECT_DIR$/one-module-infra/pom.xml" />
+        <option value="$PROJECT_DIR$/one-module-system/pom.xml" />
+        <option value="$PROJECT_DIR$/one-server/pom.xml" />
       </set>
     </option>
   </component>
